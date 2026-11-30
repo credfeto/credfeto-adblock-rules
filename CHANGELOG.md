@@ -11,11 +11,11 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 ## [Unreleased]
 ### Security
 ### Added
-- Local nginx server setup (server/install.sh): serves adblock.txt and hosts.txt over internal HTTP from an hourly-synced clone, so LAN consumers need no external egress
+- Local nginx server serving adblock.txt and hosts.txt to the LAN without external egress
 ### Fixed
 ### Changed
 - Pin GitHub Actions `uses:` references to commit SHA instead of tag
-- Hardened the GitHub Pages deploy workflow: single-commit gh-pages publishes (force_orphan) and shallow checkout
+- Hardened GitHub Pages deploy: single-commit gh-pages publishes and shallow checkout
 ### Deprecated
 ### Removed
 ### Deployment Changes
