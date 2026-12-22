@@ -13,6 +13,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 ### Added
 - Local nginx server serving adblock.txt and hosts.txt to the LAN without external egress
 ### Fixed
+- Set persist-credentials on checkout steps and fix zizmor findings
 ### Changed
 - Pin GitHub Actions `uses:` references to commit SHA instead of tag
 - Hardened GitHub Pages deploy: single-commit gh-pages publishes and shallow checkout
